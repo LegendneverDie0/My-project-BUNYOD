@@ -1,0 +1,188 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+.header{
+    padding: 45px 0;
+    background-color: #fff;
+}
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header__nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header_lang{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.turtle{
+    border: none;
+    width: 80px;
+    height: 39px;
+    font-family: "Inter";
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.creator{
+    border: 1px solid rgb(174, 174, 174)  ;
+    background-color: rgb(224, 224, 224);
+}
+.image{
+    width: 150px;
+    height: 40px;
+    margin-left: 65px;
+    margin-top: 65px;
+}
+.dialog{
+    width: 650px;
+    height: 786px;
+    background-color: white;
+    border-radius: 50px;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 395px;
+    margin-top: 52px;
+    margin-bottom: 52px;
+    
+    
+}
+.off{
+    font-family: "Inter";
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+color: #F0400F;
+line-height: 100%;
+letter-spacing: 0%;
+margin-left: 150px;
+margin-top: 65px;
+}
+h1{
+    font-family: "Inter";
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #0E0D5D;
+margin-left: 83px;
+margin-top: 150px;
+}
+.btn{
+    border: none;
+    font-size: 28px;
+    border-radius: 20px;
+}
+.div{
+    display: flex;
+    background-color: #F5F5F5;
+    justify-content: center;
+    width: 533px;
+    height: 52px;
+    margin-left: 65px;
+    gap: 82px;
+    border-radius: 20px;
+      margin-top: 35px;
+}
+.btn:hover{
+    transition: 0.5s;
+    background-color: white;
+    font-family: "Inter";
+    font-size: 32px;
+    width: 255px;
+    height: 54px;
+}
+.ora{
+justify-content: center;
+text-align: center;
+padding-top: 47px;
+
+}
+.ort{
+    margin-top: 39px;
+    width: 533px;
+    height: 70px;
+    font-family: "Inter";
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+width: 533;
+height: 70;
+top: 607px;
+left: 459px;
+border-radius: 20px;
+border-width: 1px;
+opacity: 1;
+padding-left: 51px;
+
+
+}
+.crash{
+    width: 533px;
+    height: 70px;
+font-family: "Inter";
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+width: 533;
+height: 70;
+top: 607px;
+left: 459px;
+border-radius: 20px;
+border-width: 1px;
+opacity: 1;
+padding-left: 51px;
+}
+.krut{
+    font-family: "Inter";
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000A3;
+margin-left: 213px;
+margin-top: 18px;
+}
+    .konets{
+width: 202px;
+height: 67px;
+top: 868px;
+left: 785px;
+border-radius: 20px;
+background-color: #F69E86;
+font-family: "Inter";
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+border: none;
+opacity: 1;
+color: white;
+margin-left: 390px;
+margin-top: 31px;
+}
+.konets:hover{
+    transition: 0.5s;
+    background-color: #F0400F;
+}
